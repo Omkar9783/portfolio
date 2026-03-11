@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Onkar Patil's Personal Portfolio 🚀
 
-## Getting Started
+A modern, high-performance personal portfolio built with **Next.js 15**, **Tailwind CSS**, and **Framer Motion**. This project features a clean "sleek-portfolio" aesthetic with a custom 3D grid background, smooth theme transitions, and a dedicated resume experience.
 
-First, run the development server:
+![Portfolio Screenshot](https://raw.githubusercontent.com/Onkar9022/Portfolio/main/public/og-image.png) *(Note: Add your actual OG image link here)*
+
+## ✨ Key Features
+
+- **3D Background Grid**: A fixed, full-viewport background grid with a "stretching" effect from corner to corner.
+- **Smooth Theme Transitions**: Buttery-smooth 500ms cross-fade between Light, Dark, and System themes.
+- **Premium Typography**: Uses `Inter` for clarity, `Newsreader` for elegant headers/quotes, and `JetBrains Mono` for metadata.
+- **Dynamic Quotes**: An auto-rotating section that cycles through curated developer quotes with fade animations.
+- **Skill Documentation Links**: 18+ technologies integrated with official brand logos from `react-icons`, each linking directly to its documentation.
+- **Dedicated Resume Page**: A standalone `/resume` route for a clean PDF download and experience overview.
+- **Responsive Navigation**: Fully optimized for mobile, tablet, and desktop viewports with a smart-wrapping navbar.
+- **Real-time Local Clock**: Displays the actual current time in Solapur, Maharashtra IND.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 15 (App Router)](https://nextjs.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/) & [React Icons (Simple Icons)](https://react-icons.github.io/react-icons/)
+- **Theme Management**: [next-themes](https://github.com/pacocoursey/next-themes)
+- **Deployment**: [Vercel](https://vercel.com/) (Recommended)
+
+## 📂 Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+├── app/
+│   ├── components/    # Reusable UI components (Hero, Navbar, Quotes, etc.)
+│   ├── resume/        # Dedicated resume page
+│   ├── projects/      # Standalone projects page
+│   ├── blogs/         # Blog placeholder page
+│   ├── globals.css    # Tailwind v4 globals & custom design tokens
+│   └── layout.tsx     # Root layout with 3D background & ThemeProvider
+├── public/            # Static assets (avatar.png, resume.pdf)
+└── data.ts            # Centralized portfolio data (Update this for easy customization)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Onkar9022/Portfolio.git
+   cd Portfolio
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-## Learn More
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+4. **Open in browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000) to see the live site.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To personalize the portfolio with your own data, simply edit the `app/data.ts` file. You can update your name, bio, social links, projects, and skills without touching the component code!
 
-## Deploy on Vercel
+## 📜 License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is open-source and available under the [MIT License](LICENSE).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Built with ❤️ by [Onkar Patil](https://github.com/Onkar9022)
