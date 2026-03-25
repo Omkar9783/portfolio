@@ -24,7 +24,7 @@ export default function Projects() {
           >
             {/* Title + links */}
             <div className="mb-2 flex items-start justify-between gap-2">
-              <h3 className="font-semibold text-foreground">{project.title}</h3>
+              <h3 className="font-bold text-foreground font-serif">{project.title}</h3>
               <div className="flex shrink-0 items-center gap-2">
                 {project.live && (
                   <Link

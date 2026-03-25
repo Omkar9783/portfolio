@@ -38,14 +38,15 @@ export const skills = [
 // ---------- PROJECTS ----------
 export const projects = [
   {
-    title: "Project One",
-    description: "A short description of what this project does and the problem it solves.",
-    tags: ["Next.js", "TypeScript", "MongoDB"],
-    github: "https://github.com/yourusername/project-one",
-    live: "https://your-project.vercel.app",
+    title: "Incognito Chat",
+    timeline: "19-12-2025",
+    description: "Incognito Chat is a real-time messaging application built with Next.js, TypeScript, and WebSocket. It allows users to send and receive messages in real-time, with features like  user authentication, and message encryption.",
+    tags: ["WebSocket", "Next.js", "TypeScript", "JavaScript", "Tailwindcss", "Postman"],
+    github: "https://github.com/Onkar9022/IncognitoChat.git",
+    live: "https://incognito-chat-ruby.vercel.app",
     status: "live",   // "live" | "building" | "archived"
   },
-  {
+  { 
     title: "Project Two",
     description: "Another cool project. Describe the key features and what you learned building it.",
     tags: ["React", "Node.js", "Express"],
@@ -60,6 +61,40 @@ export const projects = [
     github: "https://github.com/yourusername/project-three",
     live: "https://your-project-3.vercel.app",
     status: "live",
+  },
+];
+
+// ---------- BLOGS ----------
+export type Blog = {
+  slug: string;
+  title: string;
+  excerpt: string;
+  date: string;
+  readTime: string;
+  tags: string[];
+  gradient: string;
+};
+
+export const blogs: Blog[] = [
+  {
+    slug: "building-real-time-apps-with-websocket-and-nextjs",
+    title: "Building Real-Time Apps with WebSocket and Next.js",
+    excerpt:
+      "A deep dive into how WebSocket works, when to use it over polling, and how to build a production-ready real-time chat app with Next.js, TypeScript, and socket.io.",
+    date: "2025-12-19",
+    readTime: "12 min read",
+    tags: ["WebSocket", "Next.js", "TypeScript", "Real-Time"],
+    gradient: "from-blue-500/20 to-violet-500/20",
+  },
+  {
+    slug: "understanding-dynamic-routes-and-slugs-in-nextjs",
+    title: "Understanding Dynamic Routes and Slugs in Next.js",
+    excerpt:
+      "How Next.js App Router handles dynamic segments, catch-all routes, and optional catch-all routes with practical examples.",
+    date: "2025-11-10",
+    readTime: "7 min read",
+    tags: ["Next.js", "Routing", "TypeScript"],
+    gradient: "from-zinc-800 to-zinc-900",
   },
 ];
 
